@@ -24,11 +24,3 @@ document.querySelector('#copy').onclick = async () => {
     selection.addRange(range)
   }
 }
-const caption = document.querySelector('figcaption')
-caption.hidden = false
-let figure = 0
-caption.querySelector('button').onclick = () => {
-  figure = (figure + 1) % 3
-  document.querySelector('.plot img').src = 'form' + (figure + 1) + '.svg'
-  caption.querySelector('small').textContent = 'Fig. 0' + (figure + 1) + ' / ' + ['Continuum','Orbit','Phase'][figure]
-}
